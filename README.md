@@ -4,7 +4,7 @@ One small Windows window that installs, updates and starts the games by Riz Game
 
 **[Download Riz Games](https://github.com/rickjaruiz/riz-games/releases/latest/download/RizGames-Setup.exe)** (Windows 10 or 11, 64-bit)
 
-- **Epoch:** build a people, from the Stone Age to the stars.
+- **Epoch:** lead your people from the Stone Age to beyond.
 - **Grid & Grave:** survive the dead, alone or with friends.
 
 The launcher keeps itself and the games up to date. You need no account.
