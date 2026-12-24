@@ -2,7 +2,7 @@
 
 One small Windows window that installs, updates and starts the games by Riz Games Ai 26.
 
-**[Download Riz Games](https://github.com/rickjaruiz/riz-games/releases/latest/download/RizGames-Setup.exe)** (Windows 10 or 11, 64-bit)
+**[Download Riz Games](https://github.com/rizgamesai26/riz-games/releases/latest/download/RizGames-Setup.exe)** (Windows 10 or 11, 64-bit)
 
 - **Epoch:** lead your people from the Stone Age to beyond.
 - **Grid & Grave:** survive the dead, alone or with friends.
