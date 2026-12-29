@@ -6,6 +6,7 @@ One small Windows window that installs, updates and starts the games by Riz Game
 
 - **Epoch:** lead your people from the Stone Age to beyond.
 - **Grid & Grave:** survive the dead, alone or with friends.
+- **[Beastwake](https://github.com/rizgamesai26/beastwake):** a mage in a wide, wild land, alone or with friends.
 
 The launcher keeps itself and the games up to date. You need no account.
 
